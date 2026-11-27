@@ -1,20 +1,21 @@
 ### Hi there 👋
 
-Nice to meet you! I am Oleksandr. I am from 🇺🇦Odesa, Ukraine.
+Nice to meet you! I am Oleksandr.
 
-My job equals to my passion. I love WordPress and ☁️AWS.
+I do DevOps for a living. I know my way around ☁️AWS, Kubernetes, Terraform and GitHub Actions.
 
-I am an AWS Certified Solutions Architect - Associate. I work at the best place to work [glomex](https://www.glomex.com) where I try to do my magic daily.
+I do some learning and certifications outside of my main job, so I have some certs. Please check my [Credly profile](https://www.credly.com/users/oleksandr-yarosh.a5a4f074/badges/credly) for the most recent development in my cert path. 
 
 Usually I do some: 
 
-- WP development
-- infra operations (including IaC with Terraform and minor architecting)
-- some DevOps
-- some prompt engineering
-- learning
+- DevOps
+- Systems design
+- Release engineering
+- SDLC operations
+- AI Automations
 
-Please do me a favor and check out my [Credly](https://www.credly.com/users/oleksandr-yarosh.a5a4f074/badges) profile.
+📫 How to reach me:
+You can contact me here or on my [LinkedIN profile](https://www.linkedin.com/in/oleksandr-yarosh/) if you have thoughts or propositions.
 
 ---
 
@@ -29,9 +30,13 @@ There are fun stats to check out about me:
 
 ---
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=unnamedfeeling&row=2&column=5&theme=gruvbox&rank=-U)](https://github.com/ryo-ma/github-profile-trophy)
+🇺🇦🇺🇦🇺🇦 Please support my country in any of the following ways:
+-  https://u24.gov.ua/
+-  https://brave1.gov.ua/en/
 
-I mostly work in private repos, thus the stats may be inaccurate.
+---
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=unnamedfeeling&row=2&column=5&theme=gruvbox&rank=-U)](https://github.com/ryo-ma/github-profile-trophy)
 
 <!--
 **unnamedfeeling/unnamedfeeling** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
