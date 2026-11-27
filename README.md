@@ -34,10 +34,6 @@ There are fun stats to check out about me:
 -  https://u24.gov.ua/
 -  https://brave1.gov.ua/en/
 
----
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=unnamedfeeling&row=2&column=5&theme=gruvbox&rank=-U)](https://github.com/ryo-ma/github-profile-trophy)
-
 <!--
 **unnamedfeeling/unnamedfeeling** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
